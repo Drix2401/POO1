@@ -1,5 +1,6 @@
 ## Diagrama Proyecto QR (POO)
 
+```mermaid
 classDiagram
     class Persona {
         <<abstract>>
@@ -67,5 +68,4 @@ classDiagram
     AplicacionAsistencia --> "0..1" Docente : docente_actual
     AplicacionAsistencia --> "0..1" SesionClase : sesion_actual
     GestorBaseDatos ..> RegistroAsistencia : persiste
-
-
+```
