@@ -2,6 +2,8 @@
 
 ```mermaid
 classDiagram
+    direction LR
+
     class Persona {
         <<abstract>>
         -__codigo: str
